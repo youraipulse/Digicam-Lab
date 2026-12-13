@@ -1,0 +1,13 @@
+{
+  "name": "Digicam Lab",
+  "short_name": "Digicam Lab",
+  "description": "Free Y2K digicam filter: flash, noise, JPEG crunch and a date stamp. Runs in your browser.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f1520",
+  "theme_color": "#2b3a52",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

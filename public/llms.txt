@@ -1,0 +1,32 @@
+# Digicam Lab
+
+> Digicam Lab is a free, open-source web app that gives photos the look of an early-2000s compact digital camera (the "Y2K digicam" or point-and-shoot look). It runs entirely in the browser with WebGL2; photos are never uploaded.
+
+Site: https://digicam-lab.vercel.app/
+Source code (MIT licence): https://github.com/youraipulse/Digicam-Lab
+Made by AI Pulse.
+
+## What it does
+
+- Recreates a low-resolution sensor (0.3 to 5 megapixels), harsh direct flash, blown highlights, bloom, vignette, soft corners, chromatic aberration and purple fringing.
+- Adds luminance and colour noise, in-camera style oversharpening and real JPEG compression artifacts (the browser's own JPEG encoder at low quality).
+- Adds an orange date stamp in seven-segment or pixel digits, with today's date, a chosen date, date and time, or custom text.
+- Eight ready-made looks: Point-and-Shoot, Night Flash, Sunny Overexposed, Cheap Phone Cam, Cold Fluorescent, Beach Day, Party Flash, Faded Print. Every setting can be adjusted.
+- Batch mode: up to 30 photos with one look, downloaded together as a ZIP.
+- Hold to compare with the original, or a before/after split.
+- Settings can be saved and loaded as a JSON file.
+
+## How to use it
+
+1. Open https://digicam-lab.vercel.app/ and drop a photo onto the page (or pick or paste it).
+2. Pick a look in the Look tab of the menu and fine-tune it in the other tabs.
+3. Export the photo (JPEG or PNG) or the batch as a ZIP from the Export tab.
+
+## Facts
+
+- Price: free, no account, no watermark.
+- Privacy: processing happens on the device; no uploads, no cookies, no analytics. Exports are re-encoded and carry no EXIF or GPS data.
+- Input: JPEG, PNG, WebP; HEIC where the browser can decode it. Photos up to 6000 px on the long side.
+- Requirements: a modern desktop or mobile browser with WebGL2.
+- Offline: a single-file build can be opened from disk without a connection.
+- It imitates the general look of the era and does not reproduce any specific camera model.

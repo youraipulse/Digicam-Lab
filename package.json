@@ -1,0 +1,40 @@
+{
+  "name": "digicam-lab",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Make any photo look like it came from a 2003 point-and-shoot. Flash, noise, JPEG crunch and a date stamp, all in your browser.",
+  "keywords": [
+    "digicam",
+    "y2k",
+    "photo-filter",
+    "webgl2",
+    "date-stamp"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:standalone": "node scripts/build-standalone.mjs",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:smoke": "playwright test",
+    "screenshots": "npm run build && node scripts/screenshots.mjs",
+    "fixtures": "node scripts/make-fixtures.mjs",
+    "demo": "npm run build && node scripts/demo.mjs",
+    "brand": "node scripts/brand-assets.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "fflate": "^0.8.4"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^22.20.8",
+    "typescript": "^7.0.2",
+    "vite": "^5.4.21",
+    "vitest": "^2.1.9"
+  }
+}

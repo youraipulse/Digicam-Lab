@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+*.log
+test-results/
+playwright-report/
+.DS_Store
+Thumbs.db
+.claude/
+
+# Demo video and frames: large, kept out of the repo
+demo/
+
+# Standalone single-file build
+dist-standalone/

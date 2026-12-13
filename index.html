@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digicam Lab: Free Y2K Digicam Filter Online</title>
+  <meta name="description" content="Free online digicam filter. Give any photo the look of an early-2000s point-and-shoot: harsh flash, noise, JPEG artifacts and a date stamp. No upload.">
+  <link rel="canonical" href="https://digicam-lab.vercel.app/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="AI Pulse">
+  <meta name="theme-color" content="#2b3a52">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Digicam Lab">
+  <meta property="og:url" content="https://digicam-lab.vercel.app/">
+  <meta property="og:title" content="Digicam Lab: Free Y2K Digicam Filter Online">
+  <meta property="og:description" content="Make any photo look like it came from a 2003 point-and-shoot: flash, noise, JPEG crunch and a date stamp. Runs in your browser, nothing is uploaded.">
+  <meta property="og:image" content="https://digicam-lab.vercel.app/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Digicam Lab: a photo of a building with the early-2000s digicam look and an orange date stamp">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Digicam Lab: Free Y2K Digicam Filter Online">
+  <meta name="twitter:description" content="Make any photo look like it came from a 2003 point-and-shoot. Runs in your browser, nothing is uploaded.">
+  <meta name="twitter:image" content="https://digicam-lab.vercel.app/og-image.jpg">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="manifest" href="./site.webmanifest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://digicam-lab.vercel.app/#app","name":"Digicam Lab","url":"https://digicam-lab.vercel.app/","description":"Free online Y2K digicam filter that gives photos the look of an early-2000s compact digital camera: harsh flash, sensor noise, JPEG artifacts and a date stamp. Batch export to ZIP. Photos are processed locally in the browser.","applicationCategory":"MultimediaApplication","applicationSubCategory":"Photo editor","operatingSystem":"Any modern browser with WebGL2","browserRequirements":"Requires JavaScript and WebGL2","inLanguage":"en","isAccessibleForFree":true,"image":"https://digicam-lab.vercel.app/og-image.jpg","screenshot":"https://digicam-lab.vercel.app/og-image.jpg","featureList":["8 ready-made looks","Harsh flash, bloom, vignette and lens effects","Sensor and colour noise","Real JPEG compression artifacts","Orange date stamp with custom dates","Batch of up to 30 photos with ZIP export","Before and after comparison","No upload, no EXIF in exports","Works offline as a single file"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"AI Pulse"},"license":"https://opensource.org/licenses/MIT","sameAs":["https://github.com/youraipulse/Digicam-Lab"]},{"@type":"FAQPage","@id":"https://digicam-lab.vercel.app/#faq","mainEntity":[{"@type":"Question","name":"Is Digicam Lab free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It is free to use, needs no account and adds no watermark. The code is open source under the MIT licence."}},{"@type":"Question","name":"Are my photos uploaded anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. Photos are processed on your device with WebGL2 and never leave your browser. The page makes no network requests after it loads."}},{"@type":"Question","name":"What is the digicam look?","acceptedAnswer":{"@type":"Answer","text":"It is the look of early-2000s compact digital cameras: a low-resolution sensor, harsh direct flash, blown highlights, oversharpened edges, colour noise, JPEG blocks, purple fringing, a vignette and an orange date stamp in the corner."}},{"@type":"Question","name":"Can I edit many photos at once?","acceptedAnswer":{"@type":"Answer","text":"Yes. Load up to 30 photos, apply one look to all of them and download them together as a ZIP file."}},{"@type":"Question","name":"Which file formats are supported?","acceptedAnswer":{"@type":"Answer","text":"JPEG, PNG and WebP photos open in every modern browser, HEIC where the browser can decode it. Exports are JPEG or PNG."}},{"@type":"Question","name":"Does it remove EXIF and location data?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every export is re-encoded in the browser, so no EXIF, GPS or camera data from the original photo is kept."}},{"@type":"Question","name":"Does it work on a phone?","acceptedAnswer":{"@type":"Answer","text":"Yes. It works in any modern mobile or desktop browser with WebGL2 support."}},{"@type":"Question","name":"Does it copy a specific camera?","acceptedAnswer":{"@type":"Answer","text":"No. It imitates the general look of the era with image filters and does not reproduce any real camera model."}}]}]}</script>
+</head>
+<body>
+  <a class="skin-skip" href="#panel">Skip to settings</a>
+
+  <div class="app" id="app">
+    <header class="topbar">
+      <h1 class="brand">Digicam Lab <span class="by">by AI Pulse</span></h1>
+      <p class="tagline">Free Y2K digicam filter: flash, noise, JPEG crunch and a date stamp. Nothing is uploaded.</p>
+      <div class="topbar-actions">
+        <button type="button" class="btn" id="btn-help" aria-haspopup="dialog">Help</button>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <main class="stage" id="stage" aria-label="Photo">
+        <div class="plain-view" id="plain-view">
+          <div class="plain-tools" role="toolbar" aria-label="View">
+            <button type="button" class="btn small" id="pv-zoom-out" aria-label="Zoom out">&minus;</button>
+            <span class="zoom-label" id="pv-zoom">100%</span>
+            <button type="button" class="btn small" id="pv-zoom-in" aria-label="Zoom in">+</button>
+            <button type="button" class="btn small" id="pv-compare" title="Hold to compare (Space)">Hold to compare</button>
+            <span class="pv-size" id="pv-size"></span>
+          </div>
+          <div class="plain-screen" id="plain-screen"></div>
+        </div>
+        <div class="filmstrip-wrap">
+          <ol class="filmstrip" id="filmstrip" aria-label="Photos in the batch"></ol>
+        </div>
+      </main>
+      <aside class="panel" id="panel" aria-label="Settings menu" tabindex="-1"></aside>
+    </div>
+
+    <footer class="statusbar">
+      <p id="status" role="status" aria-live="polite"></p>
+    </footer>
+  </div>
+
+  <!-- the preview: mounted in the plain view by main.ts -->
+  <div class="screen" id="screen">
+    <canvas id="view" aria-label="Photo preview with the digicam look" role="img"></canvas>
+    <div class="thirds" aria-hidden="true"></div>
+    <div class="split-handle" id="split-handle" role="slider" tabindex="0" aria-label="Before/after split" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></div>
+    <div class="drop-hint" id="drop-hint" hidden><span>Drop photos to load them</span></div>
+  </div>
+
+  <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp,image/heic,image/heif,.jpg,.jpeg,.png,.webp,.heic,.heif" multiple hidden>
+  <input type="file" id="settings-input" accept="application/json,.json" hidden>
+
+  <div class="overlay" id="progress" hidden>
+    <div class="dialog" role="alertdialog" aria-modal="true" aria-labelledby="progress-label" aria-describedby="progress-count">
+      <p id="progress-label">Working</p>
+      <progress id="progress-bar" max="1" value="0"></progress>
+      <p id="progress-count"></p>
+      <button type="button" class="btn" id="progress-cancel">Cancel</button>
+    </div>
+  </div>
+
+  <dialog class="help" id="help" aria-labelledby="help-title">
+    <h2 id="help-title" tabindex="-1" autofocus>Digicam Lab</h2>
+    <p>A free Y2K digicam filter that runs in your browser. It makes ordinary photos look like they were taken
+      on an early-2000s compact digital camera: the small sensor, the harsh on-camera flash, the noise, the
+      oversharpened edges, the JPEG blocks and the orange date stamp in the corner.</p>
+    <h3>How to use it</h3>
+    <ol>
+      <li><strong>Drop</strong> a photo onto the page, open it from the Photo tab or paste it. Up to 30 at once.</li>
+      <li><strong>Pick a look</strong> in the Look tab, then fine-tune flash, colour, noise, JPEG quality and the date.</li>
+      <li><strong>Download</strong> the photo from the Export tab, or the whole batch as a ZIP.</li>
+    </ol>
+    <h3>Looks</h3>
+    <ul class="help-looks">
+      <li>Point-and-Shoot</li><li>Night Flash</li><li>Sunny Overexposed</li><li>Cheap Phone Cam</li>
+      <li>Cold Fluorescent</li><li>Beach Day</li><li>Party Flash</li><li>Faded Print</li>
+    </ul>
+    <h3>Keyboard</h3>
+    <ul>
+      <li><kbd>Space</kbd> hold to see the original</li>
+      <li><kbd>Ctrl</kbd>/<kbd>Cmd</kbd>+<kbd>S</kbd> export the current photo</li>
+      <li><kbd>R</kbd> randomize the look</li>
+      <li><kbd>&larr;</kbd> <kbd>&rarr;</kbd> previous or next photo</li>
+      <li><kbd>&uarr;</kbd> <kbd>&darr;</kbd> on the menu tabs: switch tab</li>
+    </ul>
+    <h3>Questions</h3>
+    <dl class="faq">
+      <dt>Is Digicam Lab free?</dt>
+      <dd>Yes. It is free to use, needs no account and adds no watermark. The code is open source under the MIT licence.</dd>
+      <dt>Are my photos uploaded anywhere?</dt>
+      <dd>No. Photos are processed on your device with WebGL2 and never leave your browser. The page makes no network requests after it loads.</dd>
+      <dt>What is the digicam look?</dt>
+      <dd>It is the look of early-2000s compact digital cameras: a low-resolution sensor, harsh direct flash, blown highlights, oversharpened edges, colour noise, JPEG blocks, purple fringing, a vignette and an orange date stamp in the corner.</dd>
+      <dt>Can I edit many photos at once?</dt>
+      <dd>Yes. Load up to 30 photos, apply one look to all of them and download them together as a ZIP file.</dd>
+      <dt>Which file formats are supported?</dt>
+      <dd>JPEG, PNG and WebP photos open in every modern browser, HEIC where the browser can decode it. Exports are JPEG or PNG.</dd>
+      <dt>Does it remove EXIF and location data?</dt>
+      <dd>Yes. Every export is re-encoded in the browser, so no EXIF, GPS or camera data from the original photo is kept.</dd>
+      <dt>Does it work on a phone?</dt>
+      <dd>Yes. It works in any modern mobile or desktop browser with WebGL2 support.</dd>
+      <dt>Does it copy a specific camera?</dt>
+      <dd>No. It imitates the general look of the era with image filters and does not reproduce any real camera model.</dd>
+    </dl>
+    <p class="help-foot">Made by AI Pulse. Open source under the MIT licence:
+      <a href="https://github.com/youraipulse/Digicam-Lab" rel="noopener">source code on GitHub</a>.</p>
+    <form method="dialog"><button class="btn">Close</button></form>
+  </dialog>
+
+  <noscript><p class="fatal">Digicam Lab needs JavaScript and WebGL2.</p></noscript>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>
